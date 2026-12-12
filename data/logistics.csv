@@ -1,0 +1,7 @@
+param,value,unit,note
+dock_count,2,个,卸货台数量
+unload_time_mean,45,分钟,单次卸货平均时长
+unload_time_std,10,分钟,单次卸货时长标准差
+arrival_delay_mean,6,小时,相对计划到货时间的平均延误
+arrival_delay_std,12,小时,到货延误标准差
+truck_capacity,1000,件,单卡最大装载量

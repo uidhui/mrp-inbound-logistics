@@ -1,0 +1,17 @@
+item_id,name,item_type,uom,lead_time_weeks,lot_rule,lot_size,safety_stock,initial_inventory
+R1,扫地机器人整机,FG,台,1,LFL,0,20,50
+A1,底盘总成,SA,件,1,LFL,0,10,30
+S2,底盘结构件,COM,件,3,FOQ,500,200,800
+W1,驱动轮组,SA,套,1,LFL,0,10,40
+M1,驱动电机,COM,件,3,FOQ,1000,500,1200
+S3,轮毂,COM,件,2,FOQ,1000,300,1000
+Z1,边刷总成,SA,套,1,LFL,0,10,30
+B1,电池包,SA,件,1,LFL,0,10,40
+C1,电芯,COM,件,4,FOQ,3000,1500,2000
+E1,BMS板,COM,件,3,FOQ,500,200,600
+P1,主控板,SA,件,1,LFL,0,10,40
+U1,MCU,COM,件,4,FOQ,500,200,300
+K1,传感器组,COM,件,3,FOQ,500,200,400
+D1,尘盒,SA,件,1,LFL,0,10,40
+F1,滤网,COM,件,2,FOQ,2000,500,1500
+H1,上盖,COM,件,2,FOQ,500,200,300
