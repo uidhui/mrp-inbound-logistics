@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# 虚拟环境
+.venv/
+venv/
+
+# IDE
+.idea/
+.vscode/
+
+# 本机验证辅助（非项目内容）
+.deps/
+wheels/
+.tmp/
+
+# pip / pytest 临时残留（环境配置中断时可能留在项目根）
+pip-*/
+pytest-cache-files-*/
+
+# matplotlib 缓存
+.mplconfig/
+
+# Streamlit 本地运行残留（凭据、机器标识、USERPROFILE 重定向产生的缓存）
+.streamlit/credentials.toml
+.streamlit/machine_id_v4
+AppData/
+
+# 含个人信息的交付物（本地保留用于提交，不进入仓库）
+*.docx
+*.pptx
+
+# 测试生成的图表
+figures/_pytest/
+
+# 环境变量与日志
+.env
+*.log
