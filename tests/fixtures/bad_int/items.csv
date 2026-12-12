@@ -1,0 +1,2 @@
+item_id,name,item_type,uom,lead_time_weeks,lot_rule,lot_size,safety_stock,initial_inventory
+R1,整机,FG,台,abc,LFL,0,0,0
